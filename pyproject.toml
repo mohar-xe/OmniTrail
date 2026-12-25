@@ -1,7 +1,7 @@
 [project]
-name = "edgerag"
+name = "omnitrail"
 version = "0.1.0"
-description = "Add your description here"
+description = "Traceable multimodal retrieval — pick the trail, not the tale."
 readme = "README.md"
 authors = [
     { name = "mohar-xe", email = "official.mohar.d@gmail.com" }
@@ -10,7 +10,7 @@ requires-python = ">=3.12"
 dependencies = []
 
 [project.scripts]
-edgerag = "edgerag:main"
+omnitrail = "omnitrail:main"
 
 [build-system]
 requires = ["uv_build>=0.12.23,<0.13.0"]
